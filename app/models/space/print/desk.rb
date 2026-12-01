@@ -5,8 +5,8 @@ module Space
     def to_esc(pr, aim: 'order')
       case aim
       when 'order'
-        pr.text_big_center "#{organ.name}"
-        pr.text_center '预结单'
+        pr.text_big "#{organ.name}", align: 'center'
+        pr.text '预结单', align: 'center'
         pr.dash
         pr.text_big "#{self.class.human_attribute_name(:name)}：#{name}"
         pr.dash
@@ -51,8 +51,8 @@ module Space
         pr.text_vcenter('扫码点餐')
         pr.text_v_big(name)
       when 'checklist'
-        pr.text_big_center "#{organ.name}"
-        pr.text_center '桌台划菜单'
+        pr.text_big "#{organ.name}", align: 'center'
+        pr.text '桌台划菜单', align: 'center'
         pr.dash
         total = 0
         cols = []
